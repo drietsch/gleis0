@@ -1,0 +1,144 @@
+{
+  "stops": [
+    {
+      "id": "ueberblick",
+      "kind": "overview",
+      "s": 0,
+      "look": [
+        13.0175565,
+        47.8023338
+      ],
+      "range": 3000,
+      "pitch": -34,
+      "heading": 222,
+      "orbit": 14,
+      "dwell": 7,
+      "kicker": "GLEIS NULL · VIEW",
+      "title": "3,4 Kilometer. Mitten in der Stadt.",
+      "text": "Seit 1920 verbindet die Stieglbahn den Abzweig Aiglhof mit der Stieglbrauerei, quer durch Lehen und Maxglan. Ende 2026 rollt hier der letzte Güterzug. Ein Flug über die Trasse, bevor sie sich verwandelt."
+    },
+    {
+      "id": "aiglhof",
+      "kind": "station",
+      "s": 30,
+      "look": [
+        13.025288,
+        47.80779
+      ],
+      "range": 430,
+      "pitch": -30,
+      "heading": 275,
+      "orbit": -12,
+      "dwell": 7,
+      "title": "Abzweig Aiglhof",
+      "text": "Hier verlässt die Stieglbahn die Strecke Rosenheim–Salzburg, 1,9 Kilometer westlich des Hauptbahnhofs. Kein isoliertes Gleis, sondern Infrastruktur mit Anschluss ans nationale Netz.",
+      "kicker": "STATION 01 · KM 0,0"
+    },
+    {
+      "id": "klessheimer",
+      "kind": "station",
+      "s": 1091,
+      "look": [
+        13.0134575,
+        47.8091005
+      ],
+      "range": 400,
+      "pitch": -34,
+      "heading": 288,
+      "orbit": 14,
+      "dwell": 7,
+      "title": "Kleßheimer Allee",
+      "text": "Die Trasse quert eine der großen Achsen im Westen der Stadt. Gleich daneben liegt das neue Quartier Freiraum Maxglan: eine Nachbarschaft, die einen Ort braucht.",
+      "kicker": "STATION 02 · KM 1,1"
+    },
+    {
+      "id": "panzerhalle",
+      "kind": "station",
+      "s": 1240,
+      "look": [
+        13.0114242,
+        47.8076016
+      ],
+      "range": 540,
+      "pitch": -33,
+      "heading": 252,
+      "orbit": 16,
+      "dwell": 8,
+      "title": "Panzerhalle",
+      "text": "Der bewiesene Anker: Die ehemalige Halle der Struberkaserne ist längst ein gelungener Umnutzungsort. Die Line startet nicht bei null, sie dockt an etwas an, das lokal schon funktioniert.",
+      "kicker": "STATION 03 · KM 1,2"
+    },
+    {
+      "id": "siezenheimer",
+      "kind": "station",
+      "s": 1558,
+      "look": [
+        13.0106948,
+        47.8049159
+      ],
+      "range": 420,
+      "pitch": -36,
+      "heading": 204,
+      "orbit": -14,
+      "dwell": 7,
+      "title": "Gewerbe an der Line",
+      "text": "Entlang der Strecke werden neun Industriebetriebe über eigene Gleisanschlüsse bedient. Neun fertige Andockpunkte und potenzielle weitere Knoten der Line.",
+      "kicker": "STATION 04 · KM 1,6"
+    },
+    {
+      "id": "gruenland",
+      "kind": "station",
+      "s": 2560,
+      "look": [
+        13.0120468,
+        47.7971994
+      ],
+      "range": 380,
+      "pitch": -16,
+      "heading": 190,
+      "orbit": 10,
+      "dwell": 8,
+      "title": "Das grüne Band",
+      "text": "Wo die Bahn durch Wiesen führt, lebt der High-Line-Geist am stärksten: Promenade, Aufenthalt, offener Raum statt Bebauung. Im Hintergrund der Untersberg.",
+      "kicker": "STATION 05 · KM 2,6"
+    },
+    {
+      "id": "stiegl",
+      "kind": "station",
+      "s": 3330,
+      "look": [
+        13.0215337,
+        47.7948049
+      ],
+      "range": 440,
+      "pitch": -33,
+      "heading": 77,
+      "orbit": 16,
+      "dwell": 8,
+      "title": "Stieglbrauerei",
+      "text": "Endpunkt der Trasse. Stiegl braut seit 1492, gegründet im Jahr, in dem Kolumbus segelte. Ende 2026 rollt hier der letzte Güterzug. Danach beginnt Gleis Null.",
+      "kicker": "STATION 06 · KM 3,3"
+    },
+    {
+      "id": "ausblick",
+      "kind": "overview",
+      "s": 3377,
+      "look": [
+        13.0175565,
+        47.8023338
+      ],
+      "range": 3300,
+      "pitch": -28,
+      "heading": 48,
+      "orbit": 12,
+      "dwell": 9,
+      "kicker": "GLEIS NULL",
+      "title": "Steig ein.",
+      "text": "Aus einer stillgelegten Industriebahn wird ein Innovationskorridor mitten in Salzburg, und der erste Knoten eines europäischen Modells.",
+      "cta": {
+        "label": "Zum Konzept",
+        "href": "../"
+      }
+    }
+  ]
+}
